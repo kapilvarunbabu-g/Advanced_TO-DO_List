@@ -1,0 +1,15 @@
+gradio==4.44.1
+gradio_client==1.3.0
+starlette<0.41
+fastapi<0.115
+huggingface_hub<0.26
+plotly==5.24.1
+pandas
+numpy
+spacy
+dateparser
+scikit-learn
+pytesseract
+pillow
+opencv-python-headless
+mediapipe
